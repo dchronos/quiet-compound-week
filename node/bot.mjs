@@ -130,7 +130,9 @@ async function getPositions() {
 }
 
 async function placeStockOrder(symbol, side, qty) {
-  const shares = Math.floor(qty);
+  let shares = Math.floor(qty);
+  // Clip: one share per tick so the week records many small fills.
+  shares = Math.min(shares, 1);
   if (!NAMES.includes(symbol)) return;
   if (side !== "buy" && side !== "sell") return;
   if (!(shares > 0)) return;
