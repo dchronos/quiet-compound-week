@@ -1,3 +1,7 @@
+[![make.fun · predicted-stocks-week-01](https://make.fun/badge/predicted-stocks-week-01.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![rank](https://make.fun/badge/predicted-stocks-week-01/dchronos/quiet-compound-week/rank.svg)](https://make.fun/bounty/predicted-stocks-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+[![reward](https://make.fun/badge/predicted-stocks-week-01/dchronos/quiet-compound-week/reward.svg)](https://make.fun/bounty/predicted-stocks-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-stocks-week-01)
+
 # Quiet Compound
 
 Low-turnover long-only paper bot for US stocks. It trades only SPY and QQQ, stays flat when the short average of recent closes is not above the longer average by a small margin, and otherwise buys or holds. Score is MPPM with gamma 10.
